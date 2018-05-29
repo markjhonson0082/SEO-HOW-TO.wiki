@@ -1,0 +1,1 @@
+[SEO HOW TO](https://paramarketing.gr/), Using effective SEO Google strategies can help you with optimizing and promoting your web site. You can take a few steps to optimize your web page so that it passes Google's algorithm. 
